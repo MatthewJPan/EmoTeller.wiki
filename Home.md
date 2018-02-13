@@ -1,2 +1,2 @@
-Visually-impaired individuals can only sense others’ emotions through audio cues (e.g. tones, pitches) in a conversation. We propose an Android application prototype called EmoTeller, that helps visually-impaired individuals to “sense” emotions of their conversation partner by analyzing their facial expressions. The working prototype is built using Microsoft Emotion API for image analysis. The recognized emotion is output to the user through an audio-haptic interface on the mobile phone.
+
 
